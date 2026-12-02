@@ -163,3 +163,11 @@ A bilingual (English / Simplified Chinese) directory and editorial site tracking
 * [Applications index](https://agientry.com/en/applications/claude-code)
 * [Leaderboards](https://agientry.com/en/leaderboard)
 * [AI demos](https://agientry.com/en/ai-games)
+
+### [AssetFeed](https://assetfeed.com)
+
+Embedding, reranking, OCR and AI text detection models behind one API key, plus market data for crypto, stocks, ETFs, forex and commodities over remote MCP.
+
+* [Models](https://assetfeed.com/models)
+* [AI Content Detector](https://assetfeed.com/ai-content-detector)
+* [Remote MCP server](https://assetfeed.com/mcp)
