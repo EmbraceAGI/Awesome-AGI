@@ -86,6 +86,7 @@ Related Resources:  [LangGPT](https://github.com/yzfly/LangGPT) 🔥
 |[Agentfield](https://github.com/Agent-Field/agentfield)|![GitHub Repo stars](https://badgen.net/github/stars/Agent-Field/agentfield)|Kubernetes-style control plane for deploying AI agents as distributed microservices, with built-in service discovery, durable workflows, and observability.|AI Agent 分布式部署控制平面|
 |[Bifrost](https://github.com/maximhq/bifrost)|-|Open-source, self-hosted AI gateway for multi-provider routing, load balancing, failover, observability, and OpenAI-compatible APIs.|-|
 |[Frink](https://github.com/benord-labs/frink)|![GitHub Repo stars](https://badgen.net/github/stars/benord-labs/frink)|Desktop-first, open-source (MIT) application for running parallel agents, and multi-step custom workflows triggered by schedules, webhooks or events from tools like Linear and Sentry, across your already-used providers.|桌面优先的开源（MIT）应用，可在你已经在用的各家 AI 编程服务商上运行并行智能体，以及由定时调度、Webhook 或 Linear、Sentry 等工具的事件触发的多步骤自定义工作流。|
+|[Aident Loadout](https://aident.ai)|![GitHub Repo stars](https://badgen.net/github/stars/Aident-AI/aident-skill)|Hosted capability layer for AI agents: one remote MCP server, CLI and agent skill that let Claude Code, Codex, Cursor and other MCP clients run actions in connected apps and use 400+ Skills, with credentials kept in a vault and every action recorded in an audit log.|Hosted service (pay-as-you-go); MIT skill repo [Aident-AI/aident-skill](https://github.com/Aident-AI/aident-skill); [MCP docs](https://docs.aident.ai/loadout/mcp)|
 
 ## Agents
 
