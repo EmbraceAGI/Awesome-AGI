@@ -55,6 +55,7 @@ Related Resources:  [LangGPT](https://github.com/yzfly/LangGPT) 🔥
 |[AgentENV](https://github.com/kvcache-ai/AgentENV)|![GitHub Repo stars](https://badgen.net/github/stars/kvcache-ai/AgentENV)|Large-scale agent environment platform used for Kimi K3 agentic RL|Firecracker microVMs, <50ms resume|
 |[Agent QA](https://github.com/vostride/agent-qa)|![GitHub Repo stars](https://badgen.net/github/stars/vostride/agent-qa)|Application-testing agent and harness that runs natural-language web, Android, and iOS regression journeys and retains steps, screenshots, logs, and results|CLI, MCP, agent skills|
 |[Orbi](https://github.com/orbi-build/orbi)|![GitHub Repo stars](https://badgen.net/github/stars/orbi-build/orbi)|Open-source (AGPL-3.0) coding agent that works from labeled GitHub Issues: implements in an isolated worktree, runs tests, opens a PR, merges after a separate AI review and CI gate, and ships a tagged release|Self-hostable; site: [orbi.build](https://orbi.build/)|
+|[i247](https://github.com/maddevsio/i247)|![GitHub Repo stars](https://badgen.net/github/stars/maddevsio/i247)|MIT-licensed software factory harness inside an ADE: developers set goals, respond to blockers, and improve rules/process; the factory breaks goals into tasks, assigns agents, independently reviews results, and delivers via local/CI gates using GitHub issues and PRs as its ledger|T3 Code managed workflows; Orca native-chat pilot|
 
 ## Frameworks and Platforms
 
